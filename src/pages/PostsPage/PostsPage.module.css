@@ -1,0 +1,155 @@
+.page {
+  width: min(100%, 960px);
+  margin: 0 auto;
+  padding: 48px 20px 64px;
+}
+
+.header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 28px;
+}
+
+.eyebrow {
+  margin: 0 0 8px;
+  color: #406b3a;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+
+.title {
+  margin: 0;
+  color: #17201a;
+  font-size: 42px;
+  line-height: 1.1;
+}
+
+.description {
+  max-width: 360px;
+  margin: 0;
+  color: #516058;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.status,
+.error {
+  padding: 18px;
+  border: 1px solid #d7dfd4;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #17201a;
+}
+
+.error {
+  border-color: #d9a09b;
+  color: #8f241a;
+}
+
+.postsList {
+  display: grid;
+  gap: 14px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.postItem {
+  padding: 18px;
+  border: 1px solid #dfe6dc;
+  border-radius: 8px;
+  background: #ffffff;
+  box-shadow: 0 12px 28px rgba(36, 48, 39, 0.08);
+}
+
+.postLink {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  color: #17201a;
+  text-decoration: none;
+}
+
+.postLink:hover .postTitle {
+  text-decoration: underline;
+}
+
+.postNumber {
+  flex: 0 0 auto;
+  color: #6e7a71;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.postTitle {
+  font-size: 20px;
+  font-weight: 800;
+  line-height: 1.3;
+}
+
+.postBody {
+  margin: 10px 0 0;
+  color: #516058;
+  font-size: 16px;
+  line-height: 1.55;
+}
+
+.pagination {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  justify-content: center;
+  margin-top: 28px;
+}
+
+.paginationButton,
+.activePageButton {
+  min-width: 42px;
+  min-height: 40px;
+  padding: 0 14px;
+  border: 1px solid #cbd6c8;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #17201a;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.paginationButton:disabled {
+  color: #98a19a;
+  cursor: not-allowed;
+}
+
+.activePageButton {
+  border-color: #315c2b;
+  background: #315c2b;
+  color: #ffffff;
+}
+
+@media (max-width: 680px) {
+  .page {
+    padding: 32px 14px 48px;
+  }
+
+  .header {
+    display: block;
+  }
+
+  .title {
+    font-size: 34px;
+  }
+
+  .description {
+    margin-top: 14px;
+  }
+
+  .postLink {
+    align-items: flex-start;
+  }
+}
